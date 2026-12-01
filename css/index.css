@@ -281,3 +281,40 @@ h2 {
         grid-template-columns: 1fr;
     }
 }
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skills li::before {
+    content: "✦";
+    color: #9283A5;
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.skills li {
+    background-color: #E4D9E7;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 18px;
+}
+
+footer {
+    color: antiquewhite;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    text-shadow: 0 1px 4px #000;
+}
+
+footer p {
+    margin: 0;
+}
