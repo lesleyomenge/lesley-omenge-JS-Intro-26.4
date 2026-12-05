@@ -1,7 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap');
+/* Google Fonts */
 
-@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap');
 
+
+/* Global Styling */
 
 body {
     background-image: url("../images/beach-background.jpeg");
@@ -13,6 +15,8 @@ body {
     font-family: 'Courier Prime', Georgia;
     margin: 0;
 }
+
+/* Header and Navigation */
 
 header {
     padding: 30px 20px 20px;
@@ -54,14 +58,14 @@ nav ul {
     margin: 0;
 }
 
-nav li + li::before {
+nav li+li::before {
     content: "✦";
     color: #9283A5;
     margin-right: 10px;
     font-size: 10px;
 }
 
-nav a{
+nav a {
     color: rgb(113, 57, 11);
     text-decoration: none;
     font-size: 16px;
@@ -72,6 +76,8 @@ nav a:hover {
     text-underline-offset: 8px;
 }
 
+/* Portfolio Layout */
+
 .portfolio {
     background-color: antiquewhite;
     width: 78%;
@@ -79,14 +85,14 @@ nav a:hover {
     padding: 40px;
     box-sizing: border-box;
     border-radius: 30px;
-    
+
 }
 
 .portfolio section {
     margin-bottom: 50px;
 }
 
-
+/* Section Headings */
 
 h2 {
     font-family: 'Special Elite', Georgia;
@@ -99,12 +105,10 @@ h2 {
     padding: 15px 0 10px;
     font-size: 30px;
     letter-spacing: 0.3cap;
-    
+
 }
 
-
-
-
+/* About section */
 
 .aboutcontent {
     display: flex;
@@ -124,10 +128,10 @@ h2 {
 
 
 .photoframe {
-    background-color:  #9283A5;
+    background-color: #9283A5;
     padding: 10px;
     border-radius: 30px;
-    
+
 
 }
 
@@ -140,7 +144,7 @@ h2 {
 }
 
 
-
+/* Experience section */
 
 .experiencelist {
     display: grid;
@@ -149,17 +153,17 @@ h2 {
     gap: 40px;
     list-style: none;
     padding: 40px 0px;
-    
-    
-    
+
+
+
 }
 
 .experiencelist li {
     padding: 20px;
     border: 2px solid #477E86;
     border-radius: 20px;
-    
-    
+
+
 }
 
 .experiencelist h3 {
@@ -170,16 +174,48 @@ h2 {
     padding-bottom: 12px;
     width: 90%;
     box-sizing: border-box;
-    
+
 }
 
 .experiencelist p {
     font-size: 17px;
     line-height: 1.5;
     margin: 0;
-    
+
 }
 
+/* Section Heading Dividers */
+
+.experience h2::before,
+.experience h2::after,
+.skills h2::before,
+.skills h2::after,
+.projects h2::before,
+.projects h2::after,
+.connect h2::before,
+.connect h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: rgb(113, 57, 11);
+}
+
+.skills h2::before,
+.skills h2::after {
+    flex: 0 1 400px;
+}
+
+.projects h2::before,
+.projects h2::after {
+    flex: 0 1 330px;
+}
+
+.connect h2::before,
+.connect h2::after {
+    flex: 0 1 150px;
+}
+
+/* Skills Section */
 
 .skills ul {
     display: flex;
@@ -202,33 +238,42 @@ h2 {
 .skills li {
     background-color: #E4D9E7;
     border-radius: 30px;
-    padding: 12px 25px;
+    padding: 12px 20px;
     font-size: 18px;
 }
 
-.experience h2::before,
-.experience h2::after,
-.connect h2::before,
-.connect h2::after{
-    content: "";
-    flex: 1;
-    height: 1px;
-    background-color: rgb(113, 57, 11);
+/* Projects Section */
 
+.projects ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 600px;
 }
 
-.connect h2::before,
-.connect h2::after {
-    flex: 0 0 200px;
+.projects li {
+    text-align: center;
+    font-size: 18px;
+    padding: 15px;
+    overflow-wrap: anywhere;
 }
 
+.projects li::after {
+    content: "───── ✦ ─────";
+    display: block;
+    color: #9283A5;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+/* Connect Section */
 
 .connectlinks {
     display: flex;
     justify-content: center;
     gap: 30px;
     list-style: none;
-    padding: 20px 0px 0px  0px;
+    padding: 20px 0px 0px 0px;
     margin: 0;
 }
 
@@ -246,7 +291,7 @@ h2 {
 
 .connectlinks a:hover {
     background-color: #9283A5;
-    
+
 }
 
 .connectlinks i {
@@ -266,8 +311,7 @@ h2 {
     letter-spacing: 0.3cap;
 }
 
-
-
+/* Guestbook and Message Form */
 
 .guestbook {
     background-color: antiquewhite;
@@ -288,7 +332,8 @@ h2 {
     margin: 0 auto;
 }
 
-#message input {
+#message input,
+#message textarea {
     background-color: transparent;
     border: none;
     border-bottom: 1px solid #9283A5;
@@ -299,13 +344,6 @@ h2 {
 }
 
 #message textarea {
-    background-color: transparent;
-    border: none;
-    border-bottom: 1px solid #9283A5;
-    padding: 12px 0;
-    font-family: inherit;
-    font-size: 16px;
-    color: #71390B;
     min-height: 120px;
     resize: vertical;
 }
@@ -380,8 +418,7 @@ h2 {
     text-decoration: underline;
 }
 
-
-
+/* Footer */
 
 footer {
     color: antiquewhite;
@@ -395,9 +432,14 @@ footer p {
     margin: 0;
 }
 
+
+/* Sunset Background View */
+
 .sunsetview {
     height: 100vh;
 }
+
+/* Tablet Layout */
 
 @media (max-width: 900px) {
     .aboutcontent {
@@ -409,10 +451,10 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
         gap: 25px;
     }
-    
+
     .connect h2::before,
     .connect h2::after {
-    flex: 0 1 40px;
+        flex: 0 1 40px;
     }
 
     .connectlinks {
@@ -430,13 +472,13 @@ footer p {
     }
 }
 
+/* Mobile Layout */
+
 @media (max-width: 600px) {
     .experiencelist {
         grid-template-columns: 1fr;
     }
-}
 
-@media (max-width: 600px) {
     .guestbook {
         width: 90%;
         padding: 20px;
@@ -453,5 +495,23 @@ footer p {
 
     #messages button {
         min-height: 44px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 26px;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    .portfolio {
+        width: 90%;
+        padding: 20px;
     }
 }

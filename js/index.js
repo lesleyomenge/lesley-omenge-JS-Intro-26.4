@@ -1,3 +1,4 @@
+// Create the footer and display the current year
 const body = document.querySelector("body");
 
 const newFooter = document.createElement("footer");
@@ -10,6 +11,8 @@ const copyright = document.createElement("p");
 copyright.innerHTML = `© Lesley Omenge ${thisYear}`;
 footer.appendChild(copyright);
 
+// Display skills
+
 const skills = ["HTML", "CSS", "JavaScript", "Git", "GitHub","Figma", "DaVinci Resolve"];
 const skillsSection = document.getElementById("skills");
 const skillsList = skillsSection.querySelector("ul");
@@ -18,6 +21,8 @@ for (let i = 0; i < skills.length; i++) {
     skill.innerText = skills[i];
     skillsList.appendChild(skill);
 }
+
+// Handle message form submission
 
 const messageForm = document.querySelector('form[name="leave_message"]');
 messageForm.addEventListener("submit", function(event) {
@@ -52,3 +57,34 @@ messageForm.addEventListener("submit", function(event) {
     
     messageForm.reset();
 });
+
+// Fetch repositories from the GitHub API
+
+fetch("https://api.github.com/users/lesleyomenge/repos")
+    
+    .then(function(response) {
+        if (!response.ok) {
+            throw new Error("Unable to load repositories");
+        }
+        return response.json();
+    })
+
+    .then(function(data) {
+        const repositories = data;
+        console.log(repositories);
+    
+        const projectSection = document.getElementById("projects");
+        const projectList = projectSection.querySelector("ul");
+    
+        for (let i = 0; i < repositories.length; i++) {
+            const project = document.createElement("li");
+            project.innerText = repositories[i].name;
+            projectList.appendChild(project);
+        }
+    })
+
+    .catch(function(error){
+        console.log(error);
+        const projects = document.querySelector('#projects ul')
+        projects.innerText = "Unable to load repositories. Try again later.";
+    });
