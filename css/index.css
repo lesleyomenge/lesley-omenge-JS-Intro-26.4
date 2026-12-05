@@ -20,11 +20,11 @@ header {
 
 h1 {
     font-family: 'Special Elite', Georgia;
-    font-size: 80px;
+    font-size: 64px;
     font-weight: bolder;
     color: antiquewhite;
     text-align: center;
-    letter-spacing: 0.5cap;
+    letter-spacing: 0.75cap;
 
 }
 
@@ -32,9 +32,9 @@ h1 {
     font-family: 'Special Elite', Georgia;
     color: antiquewhite;
     text-align: center;
-    font-size: 25px;
+    font-size: 22px;
     margin-top: 10px;
-    letter-spacing: 0.3cap;
+    letter-spacing: 0.5cap;
 }
 
 nav {
@@ -48,7 +48,7 @@ nav {
 nav ul {
     display: flex;
     justify-content: center;
-    gap: 10px;
+    gap: 8px;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -58,7 +58,7 @@ nav li + li::before {
     content: "✦";
     color: #9283A5;
     margin-right: 10px;
-    font-size: 12px;
+    font-size: 10px;
 }
 
 nav a{
@@ -97,7 +97,7 @@ h2 {
     text-align: center;
     margin-top: 0;
     padding: 15px 0 10px;
-    font-size: 35px;
+    font-size: 30px;
     letter-spacing: 0.3cap;
     
 }
@@ -117,7 +117,7 @@ h2 {
 .aboutcontent p {
     flex: 1;
     text-align: left;
-    font-size: 20px;
+    font-size: 18px;
     padding: 0 0 30px;
 }
 
@@ -163,7 +163,7 @@ h2 {
 }
 
 .experiencelist h3 {
-    font-size: 22px;
+    font-size: 19px;
     font-weight: normal;
     margin: 10px 0 20px;
     border-bottom: 0.5px solid #477E86;
@@ -174,10 +174,36 @@ h2 {
 }
 
 .experiencelist p {
-    font-size: 18px;
+    font-size: 17px;
     line-height: 1.5;
     margin: 0;
     
+}
+
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skills li::before {
+    content: "✦";
+    color: #9283A5;
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.skills li {
+    background-color: #E4D9E7;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 18px;
 }
 
 .experience h2::before,
@@ -253,7 +279,7 @@ h2 {
     justify-content: center;
     gap: 30px;
     list-style: none;
-    padding: 30px 0px 0px  0px;
+    padding: 20px 0px 0px  0px;
     margin: 0;
 }
 
@@ -265,7 +291,7 @@ h2 {
     border-radius: 15px;
     color: antiquewhite;
     text-decoration: none;
-    font-size: 20px;
+    font-size: 17px;
 
 }
 
@@ -284,12 +310,140 @@ h2 {
     font-family: 'Special Elite', Georgia;
     color: rgb(113, 57, 11);
     text-align: center;
-    font-size: 22px;
+    font-size: 18px;
     font-style: italic;
     margin-top: 70px;
     margin-bottom: 0px;
     letter-spacing: 0.3cap;
 }
+
+footer {
+    color: antiquewhite;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    text-shadow: 0 1px 4px #000;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+
+.guestbook {
+    background-color: antiquewhite;
+    width: 90%;
+    max-width: 800px;
+    margin: 80px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    border-radius: 30px;
+}
+
+#message form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#message input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #9283A5;
+    padding: 12px 0;
+    font-family: inherit;
+    font-size: 16px;
+    color: #71390B;
+}
+
+#message textarea {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #9283A5;
+    padding: 12px 0;
+    font-family: inherit;
+    font-size: 16px;
+    color: #71390B;
+    min-height: 120px;
+    resize: vertical;
+}
+
+#message button {
+    background-color: transparent;
+    border: 2px solid #477E86;
+    border-radius: 15px;
+    color: #477E86;
+    font-family: inherit;
+    font-size: 16px;
+    padding: 15px 40px;
+    align-self: center;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#message button:hover {
+    background-color: #477E86;
+    color: antiquewhite;
+}
+
+#messages {
+    margin-top: 50px;
+}
+
+#messages ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#messages li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #9283A5;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+#messages span {
+    order: -1;
+    width: 100%;
+    font-size: 16px;
+    font-style: italic;
+    overflow-wrap: anywhere;
+}
+
+#messages a {
+    color: #79698D;
+}
+
+#messages a::before {
+    content: "— ";
+}
+
+#messages button {
+    background-color: transparent;
+    border: none;
+    color: #79698D;
+    font-family: inherit;
+    padding: 12px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+#messages button:hover {
+    text-decoration: underline;
+}
+
+
+
 
 footer {
     color: antiquewhite;
@@ -341,5 +495,25 @@ footer p {
 @media (max-width: 600px) {
     .experiencelist {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .guestbook {
+        width: 90%;
+        padding: 20px;
+        margin: 40px auto;
+    }
+
+    #message button {
+        width: 100%;
+    }
+
+    #messages li {
+        padding: 15px;
+    }
+
+    #messages button {
+        min-height: 44px;
     }
 }

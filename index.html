@@ -21,6 +21,7 @@
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#connect">Connect</a></li>
+                    <li><a href="#message">Message</a></li>
                 </ul>
             </nav>
         </header>
@@ -120,7 +121,36 @@
                 <p class="closing">thanks for wandering through</p>
 
             </section>
+
         </main>
+
+        <div class="guestbook">
+            <section id="message">
+                <h2> Leave a Message </h2>
+                <form name="leave_message">
+                    <label for="name"> Your name:</label>
+                    <input type="text" id="name" name="usersName" required>
+
+                    <label for="email"> Your email:</label>
+                    <input type="email" id="email" name="usersEmail" required>
+
+                    <label for="usersMessage"> Your message:</label>
+                    <textarea id="usersMessage" name="usersMessage" required></textarea>
+
+                    
+                    <button type="submit">Submit</button>
+
+                </form>
+            </section>
+
+            <section id="messages" hidden>
+                <h2>Messages</h2>
+                <ul></ul>
+                
+            </section>
+        </div>
+       
+
         <div class="sunsetview"></div>
         <script src="js/index.js"></script>
     </body>
