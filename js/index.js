@@ -19,3 +19,32 @@ for (let i = 0; i < skills.length; i++) {
     skillsList.appendChild(skill);
 }
 
+fetch("https://api.github.com/users/lesleyomenge/repos")
+    
+    .then(function(response) {
+        if (!response.ok) {
+            throw new Error("Unable to load repositories");
+        }
+        return response.json();
+    })
+
+    .then(function(data) {
+        const repositories = data;
+        console.log(repositories);
+    
+        const projectSection = document.getElementById("projects");
+        const projectList = projectSection.querySelector("ul");
+    
+        for (let i = 0; i < repositories.length; i++) {
+            const project = document.createElement("li");
+            project.innerText = repositories[i].name;
+            projectList.appendChild(project);
+        }
+    })
+
+    .catch(function(error){
+        console.log(error);
+        const projects = document.querySelector('#projects ul')
+        projects.innerText = "Unable to load repositories. Try again later.";
+    });
+

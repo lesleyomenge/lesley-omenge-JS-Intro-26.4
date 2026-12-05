@@ -182,19 +182,70 @@ h2 {
 
 .experience h2::before,
 .experience h2::after,
+.skills h2::before,
+.skills h2::after,
+.projects h2::before,
+.projects h2::after,
 .connect h2::before,
-.connect h2::after{
+.connect h2::after {
     content: "";
     flex: 1;
     height: 1px;
     background-color: rgb(113, 57, 11);
-
 }
 
 .connect h2::before,
 .connect h2::after {
     flex: 0 0 200px;
 }
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skills li::before {
+    content: "✦";
+    color: #9283A5;
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.skills li {
+    background-color: #E4D9E7;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 18px;
+}
+
+.projects ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+.projects li {
+    text-align: center;
+    font-size: 18px;
+    padding: 15px;
+    overflow-wrap: anywhere;
+}
+
+.projects li::after {
+    content: "───── ❧ ─────";
+    display: block;
+    color: #9283A5;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
 
 
 .connectlinks {
@@ -240,6 +291,17 @@ h2 {
     letter-spacing: 0.3cap;
 }
 
+footer {
+    color: antiquewhite;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    text-shadow: 0 1px 4px #000;
+}
+
+footer p {
+    margin: 0;
+}
 
 .sunsetview {
     height: 100vh;
@@ -280,41 +342,4 @@ h2 {
     .experiencelist {
         grid-template-columns: 1fr;
     }
-}
-
-.skills ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    list-style: none;
-    padding: 0;
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-.skills li::before {
-    content: "✦";
-    color: #9283A5;
-    margin-right: 10px;
-    font-size: 12px;
-}
-
-.skills li {
-    background-color: #E4D9E7;
-    border-radius: 30px;
-    padding: 12px 20px;
-    font-size: 18px;
-}
-
-footer {
-    color: antiquewhite;
-    text-align: center;
-    font-size: 14px;
-    padding: 20px;
-    text-shadow: 0 1px 4px #000;
-}
-
-footer p {
-    margin: 0;
 }
