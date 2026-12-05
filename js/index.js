@@ -1,3 +1,4 @@
+// Create the footer and display the current year
 const body = document.querySelector("body");
 
 const newFooter = document.createElement("footer");
@@ -10,6 +11,8 @@ const copyright = document.createElement("p");
 copyright.innerHTML = `© Lesley Omenge ${thisYear}`;
 footer.appendChild(copyright);
 
+// Display skills
+
 const skills = ["HTML", "CSS", "JavaScript", "Git", "GitHub","Figma", "DaVinci Resolve"];
 const skillsSection = document.getElementById("skills");
 const skillsList = skillsSection.querySelector("ul");
@@ -19,6 +22,7 @@ for (let i = 0; i < skills.length; i++) {
     skillsList.appendChild(skill);
 }
 
+// Handle message form submission
 
 const messageForm = document.querySelector('form[name="leave_message"]');
 messageForm.addEventListener("submit", function(event) {
@@ -53,6 +57,8 @@ messageForm.addEventListener("submit", function(event) {
     
     messageForm.reset();
 });
+
+// Fetch repositories from the GitHub API
 
 fetch("https://api.github.com/users/lesleyomenge/repos")
     
