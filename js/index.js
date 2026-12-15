@@ -31,7 +31,7 @@ messageForm.addEventListener("submit", function(event) {
     const usersName = event.target.usersName.value;
     const usersEmail = event.target.usersEmail.value;
     const usersMessage = event.target.usersMessage.value; 
-    console.log(usersName, usersEmail, usersMessage);
+    
 
     const messageSection = document.getElementById("messages");
     const messageList = messageSection.querySelector("ul");
