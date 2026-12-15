@@ -278,8 +278,13 @@ h2 {
 }
 
 .connectlinks a {
-    display: block;
-    padding: 25px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 10px;
+    width: 180px;
+    box-sizing: border-box;
+    text-align: center; 
     background-color: #477E86;
     border: 2px solid #477E86;
     border-radius: 15px;

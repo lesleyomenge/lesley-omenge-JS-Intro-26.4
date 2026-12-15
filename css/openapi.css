@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime&family=Special+Elite&display=swap');
+
+/* General styling */
+body {
+    margin: 0;
+    background-color: #FAEBD7;
+    color: #71390B;
+    font-family: "Courier Prime", monospace;
+}
+
+h1, h2 {
+    font-family: "Special Elite", cursive;
+    font-weight: normal;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.welcome {
+    font-style: italic;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+nav a {
+    color: #71390B;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Header Banner */
+.weather-banner {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    object-position: 50% 40%;
+    border-radius: 8px;
+}
+
+/* Weather Navigation */
+.weather-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.weather-navigation button {
+    background-color: transparent;
+    color: #71390B;
+    font-family: inherit;
+    font-size: 16px;
+    width: 150px;
+    padding: 12px;
+    border: 1px solid #477E86;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.weather-navigation button:hover {
+    background-color: #71390B;
+    color: white;
+}
+
+
+/* City gallery */
+#weather-display {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    max-width: 830px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+
+
+
+/* City cards */
+.city-card {
+    color: #71390B;
+    text-align: center;
+}
+
+.city-data {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.city-card h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    min-height: 50px;
+}
+
+.city-card p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.city-card p:first-of-type {
+    font-size: 28px;
+}
+
+.city-card hr {
+    border: none;
+    border-top: 1px solid #71390B30;
+    margin: 20px;
+}
+
+
+
+
+/* City photographs */
+.city-card img {
+    width: 100%;
+    aspect-ratio: 9 / 10;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Individual photograph positions */
+.city-card img[src$="bangkok.jpg"] {
+    object-position: 48% 50%;
+}
+
+.city-card img[src$="milan.jpg"] {
+    object-position: 50% 10%;
+}
+
+.city-card img[src$="paris.jpg"] {
+    object-position: 50% 30%;
+}
+
+.city-card img[src$="mombasa.jpg"] {
+    object-position: 55% 50%;
+}
+
+.city-card img[src$="london.jpg"] {
+    object-position: 50% 70%;
+}
+
+.city-card img[src$="cebu.jpg"] {
+    object-position: 50% 40%;
+}
+
+/* Individual City Colours */
+.city-data.mombasa {
+    background-color: #D5E3DF;
+}
+
+.city-data.bangkok {
+    background-color: #ECDD9F;
+}
+
+.city-data.milan {
+    background-color: #DDA6A0;
+}
+
+.city-data.hongkong {
+    background-color: #DFD9E5;
+}
+
+.city-data.capetown {
+    background-color: #E8B995;
+}
+
+.city-data.paris {
+    background-color: #E2BFCB;
+}
+
+.city-data.london {
+    background-color: #CDB49D;
+}
+
+.city-data.cebu {
+    background-color: #CFDCC6;
+}
+
+@media (max-width: 600px) {
+    #weather-display {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
